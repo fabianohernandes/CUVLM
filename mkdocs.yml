@@ -1,0 +1,26 @@
+site_name: "CUVLM: A Practical Study"
+site_url: https://fabianohernandes.github.io/CUVLM/
+repo_url: https://github.com/fabianohernandes/CUVLM
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Theory: theory.md
+  - Tutorials: tutorials.md
+  - Interactive Laboratory: laboratory.md
+  - Validation: validation.md
+  - Performance: performance.md
+  - References: references.md
+  - 3D Wing Source Review: wing-source-review.md
+  - Development Status: development-status.md
+  - Release and Deployment: release.md
+  - CUALP Source Review: cualp-source-review.md
+  - Architecture Decisions:
+      - Project Foundation: decisions/0001-project-foundation.md
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

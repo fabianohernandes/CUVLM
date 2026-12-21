@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+site/
+.ipynb_checkpoints/
+
+# Keep private sources, working copies, and archives out of Git.
+/private_sources/
+/private_work/
+*.zip

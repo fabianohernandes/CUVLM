@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use CUVLM, cite this software and the original publication(s) for the aerodynamic formulation you use."
+type: software
+version: "0.2.0"
+license: BSD-3-Clause
+title: "CUVLM — Compressible Unsteady Vortex Lattice Method: A Practical Study"
+abstract: >-
+  CUVLM is independent personal research software created and maintained by Fabiano
+  Hernandes. It reproduces research conducted at the Instituto Tecnológico de
+  Aeronáutica (ITA), Brazil, under the academic supervision of Professor Paulo
+  Afonso de Oliveira Soviero. The original 2D formulations and CUALP development
+  are credited to Hernandes and Soviero; the original 3D subsonic wing formulation
+  is credited to Isaac Figueira Miranda and Soviero. CUVLM is not an official
+  project of ITA or ANAC.
+authors:
+  - family-names: Hernandes
+    given-names: Fabiano
+repository-code: "https://github.com/fabianohernandes/CUVLM"
+references:
+  - type: article
+    title: "Compressible Unsteady Vortex Lattice Method for Arbitrary Two-Dimensional Motion of Thin Profiles"
+    authors:
+      - family-names: Soviero
+        given-names: Paulo Afonso de Oliveira
+      - family-names: Hernandes
+        given-names: Fabiano
+    journal: Journal of Aircraft
+    year: 2007
+    volume: 44
+    issue: 5
+    doi: "10.2514/1.27441"
+  - type: article
+    title: "Unsteady Aerodynamic Coefficients Obtained by a Compressible Vortex Lattice Method"
+    authors:
+      - family-names: Hernandes
+        given-names: Fabiano
+      - family-names: Soviero
+        given-names: Paulo Afonso de Oliveira
+    journal: Journal of Aircraft
+    year: 2009
+    volume: 46
+    issue: 4
+    doi: "10.2514/1.40610"
+  - type: thesis
+    title: "Unsteady Aerodynamic Coefficients Obtained by a Compressible Vortex Lattice Method"
+    authors:
+      - family-names: Hernandes
+        given-names: Fabiano
+    institution:
+      name: Instituto Tecnológico de Aeronáutica
+    thesis-type: Doctoral thesis
+    year: 2009
+  - type: conference-paper
+    title: "Indicial Response of Thin Wings in a Compressible Subsonic Flow"
+    authors:
+      - family-names: Miranda
+        given-names: Isaac Figueira
+      - family-names: Soviero
+        given-names: Paulo Afonso de Oliveira
+    collection-title: "Proceedings of the 18th International Congress of Mechanical Engineering (COBEM 2005)"
+    year: 2005
+    url: "https://abcm.org.br/anais/cobem/2005/PDF/COBEM2005-0901.pdf"
+  - type: thesis
+    title: "Resposta indicial de asas finas em escoamento compressível subsônico"
+    authors:
+      - family-names: Miranda
+        given-names: Isaac Figueira
+    institution:
+      name: Instituto Tecnológico de Aeronáutica
+    thesis-type: Master's dissertation
+    year: 2006
+    url: "https://bdtd.ibict.br/vufind/Record/ITA_928c99a2021d13cf6dc90f818a287bcd"
